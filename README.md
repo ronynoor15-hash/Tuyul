@@ -1,0 +1,2 @@
+# Tuyul
+Teori ide
